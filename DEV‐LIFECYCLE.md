@@ -25,6 +25,24 @@ Ik heb gekozen voor een 2 column layout en die gaan in rijen onder elkaar door.
 
 # Bouwen
 
+Dit is hoe mijn code structuur er uit ziet:
+
+<img width="299" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/451d1174-2547-4bb9-a10b-b157f0dfa017">
+
+```html
+<section>
+			<h1>Event</h1>
+			<time datetime="06/03/2023">Date</time>
+
+			<img src="" alt="img" />
+			<h2>- Notes -</h2>
+
+			<textarea name="" id="" cols="30" rows="10">Typ hier je aantekeningen!</textarea>
+		</section>
+```
+
+Hierboven zie je hoe een event is gestructureerd. Onder "Notes" komt alle informatie die je hebt geleerd of wat er is verteld tijdens het event. En in de textarea kan je je aantekeningen typen tijdens het event zelf.
+
 # Integreren
 
 # Testen
