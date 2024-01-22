@@ -52,6 +52,8 @@ export async function load({}) {
 	`;
 ```
 
+Ook heb ik een .env bestand aangemaakt en daar de hygraph key en url in gezet. Op deze manier maak ik connectie met mijn hygraph cms en kan ik content ophalen.
+
 ```html
 {#each data.blogs as { title, date, image, notes } (title)}
 			<section>
