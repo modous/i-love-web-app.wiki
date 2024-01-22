@@ -43,7 +43,7 @@ Dit is hoe mijn code structuur er uit ziet:
 
 Hierboven zie je hoe een event is gestructureerd. Onder "Notes" komt alle informatie die je hebt geleerd of wat er is verteld tijdens het event. Ik haal alles op uit Hygraph en met een for each methode haal ik de titel datum plaatje en notes op voor elk aparte event. Zo hoef ik niet mezelf te herhalen.
 
-Ik gebruik @html omdat ik de text die in mijn Hygraph wil hebben zoals het staat. Als ik dit niet doe krijg ik puur html terug(bijvoorbeeld: een <p> en <li> krijg je dan te zien) Dit wordt ook wel escaping genoemd, in de meeste frameworks wordt escaping standaard gebruikt voor veiligheids redenen. Een hacker kan anders namelijk code in je html stoppen. Ik heb deze svelte docs gebruikt om achter te komen wat ik moet doen om dit te laten werken: https://svelte.dev/docs/special-tags
+Ik gebruik @html omdat ik de text die in mijn Hygraph wil hebben zoals het staat. Als ik dit niet doe krijg ik puur html terug(bijvoorbeeld: een p en li krijg je dan te zien) Dit wordt ook wel escaping genoemd, in de meeste frameworks wordt escaping standaard gebruikt voor veiligheids redenen. Een hacker kan anders namelijk code in je html stoppen. Ik heb deze svelte docs gebruikt om achter te komen wat ik moet doen om dit te laten werken: https://svelte.dev/docs/special-tags
 
 
 
