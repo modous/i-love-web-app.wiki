@@ -30,7 +30,7 @@ Dit is hoe mijn code structuur er uit ziet:
 <img width="299" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/451d1174-2547-4bb9-a10b-b157f0dfa017">
 
 
-Ik gebruik hygraph om data op te halen ik heb hiervoor een query gemaakt. Die ziet er zo uit:
+Ik heb een +page.server.js bestand aangemaakt. Ik gebruik hygraph om data op te halen ik heb hiervoor een query gemaakt. Die ziet er zo uit:
 
 ```js
 import { HYGRAPH_URL, HYGRAPH_KEY } from '$env/static/private';
