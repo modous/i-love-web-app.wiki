@@ -71,6 +71,60 @@ Hierboven zie je hoe een event op een semantische manier is gestructureerd. Onde
 Ik gebruik @html omdat ik de text die in mijn Hygraph wil hebben zoals het staat. Als ik dit niet doe krijg ik puur html terug(bijvoorbeeld: een p en li krijg je dan te zien) Dit wordt ook wel escaping genoemd, in de meeste frameworks wordt escaping standaard gebruikt voor veiligheids redenen. Een hacker kan anders namelijk code in je html stoppen. Ik heb deze svelte docs gebruikt om achter te komen wat ik moet doen om dit te laten werken: https://svelte.dev/docs/special-tags
 
 
+Ik heb nu van mijn blog ook een component gemaakt. Ik geef data mee zodat mijn component hier gebruik van kan maken. Zo laat geef ik hem mee:
+
+```html
+<main>
+		<Blog {data} />
+		
+		<section>
+			<h1>Event</h1>
+			<time datetime="06/03/2023">Date</time>
+
+			<img src="" alt="img" />
+			<h2>- Notes -</h2>
+		</section>
+	</main>
+```
+
+Ik importeer mijn component zo:
+
+```js
+<script>
+	// You can add any script logic here if needed
+	export let data;
+
+	import Blog from '$lib/components/blog/blog.svelte';
+
+	console.log(data);
+</script>
+```
+
+En zo ziet mijn component structuur er uit:
+
+<img width="143" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/324e1566-53b9-4339-a6d4-b3d6841d69ac">
+
+En dit is wat ik in mijn component heb staan:
+
+```html
+<script>
+	export let data;
+	console.log('Ik ben hier:', data);
+</script>
+
+{#each data.blogs as { title, date, image, notes } (title)}
+	<section>
+		<h1>{title}</h1>
+		<date>{date}</date>
+		<img src={image.url} alt="" />
+		<h2>- Notes -</h2>
+		<p>{@html notes.html}</p>
+	</section>
+{/each}
+```
+
+Eerst was mijn data undefined omdat ik dus geen data meegaf in de page.server pagina waar ik de component aanroep.
+
 
 # Integreren
 
