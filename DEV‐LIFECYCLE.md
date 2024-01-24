@@ -42,6 +42,9 @@ Mobile:
 Desktop:
 <img width="659" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/6bfa7185-4ffc-4c3e-b424-7327675d9032">
 
+Dit gebeurt er wanneer je op een blog klikt: 
+<img width="823" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/4223e852-2e2d-4298-b22f-d6ade0c4cb9d">
+
 # Bouwen
 
 Dit is hoe mijn code structuur er uit ziet:
