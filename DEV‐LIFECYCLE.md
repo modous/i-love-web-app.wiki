@@ -2,6 +2,7 @@ Welcome to the i-love-web-app wiki!
 
 # Analyseren
 
+## Opdracht
 Voor deze opdracht wil ik een blog maken. Het moet een overzichtspagina worden met artikelen, inspiratie en tutorials die ik gebruik bij mijn leertaken. Mijn idee is om 1 pagina te maken waar je in 2 rijen alle events kan zien. Hij moet responsive zijn en makkelijk aanpasbaar.
 
 De doel van de opdracht is leren hoe je een blog website maakt en jezelf er mee op de hoogte kan houden met de internationale ontwikkelingen (we love web sessies)
@@ -17,6 +18,12 @@ Bij deze leertaak ga ik gebruik maken van de framework Sveltekit. Ik heb geen he
 
 Ook wil ik een wave in mijn header hebben. Ik heb op internet gekeken en vond deze bron: https://foolishdeveloper.com/css-wave-animation/
 Ik ga proberen dit toe te passen aan mijn header.
+
+## Code conventies
+
+-Duidelijke benaming voor de classes
+-Duidelijke uitleg bij pushen
+-Comments bij code
 
 # Schetsen
 
