@@ -15,6 +15,9 @@ Bij deze leertaak ga ik gebruik maken van de framework Sveltekit. Ik heb geen he
 - heeft een goede code structuur waar je makkelijk je code kan vinden.
 - Goede documentatie.
 
+Ook wil ik een wave in mijn header hebben. Ik heb op internet gekeken en vond deze bron: https://foolishdeveloper.com/css-wave-animation/
+Ik ga proberen dit toe te passen aan mijn header.
+
 # Schetsen
 
 Ik heb een breakdown schets gemaakt van mijn We Love Web overzichtspagina, deze ziet er zo uit:
@@ -124,6 +127,8 @@ En dit is wat ik in mijn component heb staan:
 ```
 
 Eerst was mijn data undefined omdat ik dus geen data meegaf in de page.server pagina waar ik de component aanroep.
+
+
 
 
 # Integreren
