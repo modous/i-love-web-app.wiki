@@ -50,10 +50,12 @@ Ook heb ik een desktop schets gemaakt. Voor de desktop schets moet ik ervoor zor
 
 
 ## Figma schets:
-Mobile:
+Hierbij mijn mobile schets in figma:
+
 <img width="403" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/a9a28ce1-7115-463f-a039-1e3b57aaa2c9">
 
-Desktop:
+Hierbij mijn desktop schets in figma:
+
 <img width="659" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/6bfa7185-4ffc-4c3e-b424-7327675d9032">
 
 Dit gebeurt er wanneer je op een blog klikt: 
