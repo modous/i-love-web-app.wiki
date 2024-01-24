@@ -26,6 +26,22 @@ Ik heb een breakdown schets gemaakt van mijn We Love Web overzichtspagina, deze 
 
 Ik heb gekozen voor een 2 column layout en die gaan in rijen onder elkaar door.
 
+Ik heb nieuwe schetsen gemaakt omdat ik een veel overzichtelijkere view wil op mijn website. Ik wil dat de extra informatie is ingeklapt en pas open gaat wanneer je op de sectie klikt. Zo ziet mijn mobiele breakdown schets eruit:
+
+<img width="490" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/0bf70867-aad2-453c-8ba0-e7e1dba9adbf">
+
+Ook heb ik een desktop schets gemaakt. Voor de desktop schets moet ik ervoor zorgen dat content naar beneden wordt gepushed wanneer ik een sectie aanklik: 
+
+<img width="488" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/6eb34331-e9dd-401d-83d3-3e76bcdb19a4">
+
+
+## Figma schets:
+Mobile:
+<img width="403" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/a9a28ce1-7115-463f-a039-1e3b57aaa2c9">
+
+Desktop:
+<img width="659" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/6bfa7185-4ffc-4c3e-b424-7327675d9032">
+
 # Bouwen
 
 Dit is hoe mijn code structuur er uit ziet:
