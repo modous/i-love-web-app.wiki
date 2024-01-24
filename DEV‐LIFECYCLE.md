@@ -25,6 +25,11 @@ Ik ga proberen dit toe te passen aan mijn header.
 - Duidelijke uitleg bij pushen
 - Comments bij code
 
+Ik heb gekeken wat goede kleur combinaties zijn met behulp van deze foto:
+<img width="583" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/68944b77-bfd3-4b7f-aa02-d038b93b16f5">
+
+Ik heb uiteindelijk gekozen voor oranje paars omdat ik dit mooie kleuren vind die ook nog eens goed combineren.
+
 # Schetsen
 
 
@@ -155,6 +160,8 @@ En dit is wat ik in mijn component heb staan:
 ```
 
 Eerst was mijn data undefined omdat ik dus geen data meegaf in de page.server pagina waar ik de component aanroep.
+
+Voor de wave in mijn header heb ik deze link gebruikt: https://foolishdeveloper.com/css-wave-animation/#:~:text=Horizontal%20CSS%20Wave-,Animation,-The%20horizontal%20wave
 
 
 
