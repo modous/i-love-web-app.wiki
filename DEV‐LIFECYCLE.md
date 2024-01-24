@@ -27,11 +27,13 @@ Ik ga proberen dit toe te passen aan mijn header.
 
 # Schetsen
 
+## Wireflow
+
 Ik heb een breakdown schets gemaakt van mijn We Love Web overzichtspagina, deze ziet er zo uit:
 
 <img width="491" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/8b02aa13-696f-41dd-bfb8-7115c7303b8f">
 
-Ik heb gekozen voor een 2 column layout en die gaan in rijen onder elkaar door.
+Ik heb gekozen voor een 2 column layout en die gaan in rijen onder elkaar door. 
 
 Ik heb nieuwe schetsen gemaakt omdat ik een veel overzichtelijkere view wil op mijn website. Ik wil dat de extra informatie is ingeklapt en pas open gaat wanneer je op de sectie klikt. Zo ziet mijn mobiele breakdown schets eruit:
 
