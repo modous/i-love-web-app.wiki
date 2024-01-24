@@ -21,9 +21,9 @@ Ik ga proberen dit toe te passen aan mijn header.
 
 ## Code conventies
 
--Duidelijke benaming voor de classes
--Duidelijke uitleg bij pushen
--Comments bij code
+- Duidelijke benaming voor de classes
+- Duidelijke uitleg bij pushen
+- Comments bij code
 
 # Schetsen
 
