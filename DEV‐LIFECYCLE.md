@@ -308,3 +308,10 @@ Ik heb hem door de html validator laten lopen maar krijg veel errors waar ik nik
 <img width="1017" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/148605c5-7ea0-47f0-95fe-4b9e53b8a977">
 
 
+## Pagespeed insight
+
+Ook heb ik een pagespeed insight test gedaan waar ik op bijna alle vlakken een goed score uit kreeg. Ik scoor op SEO 85 dit komt omdat mijn document geen metabeschrijving heeft: 
+
+<img width="1295" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/03f85287-59bc-4d68-9154-e17b428e8e46">
+
+
