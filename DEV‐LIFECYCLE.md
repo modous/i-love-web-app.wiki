@@ -265,8 +265,28 @@ Ik heb op verschillende browsers mijn website getest.
 
 Chrome:
 
+In Chrome werkt de website prima!
 <img width="1189" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/abfa21f0-a829-4882-9b36-a0e52253127b">
 
 Safari:
+
+In safari blijkt dat de golvende animaties in de header niet helemaal lekker lopen. 
+
+<img width="1440" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/bf4964db-423e-4a54-abfc-847da444f1b4">
+
+
+## Device test:
+
+Samsung internet browser(phone):
+
+Ik krijg een zwarte background in plaats van wit en zijn de kleuren allemaal ook wat donkerder op de samsung internet browser: 
+
+<img width="245" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/db37374a-5192-4ac8-9200-ec9bf00d5d2f">
+
+Chrome browser(phone):
+
+Als je de Chrome browser opent op je telefoon dan ziet het er wel netjes uit:
+
+<img width="243" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/11baea68-935b-441f-8f9b-293cc8f98657">
 
 
