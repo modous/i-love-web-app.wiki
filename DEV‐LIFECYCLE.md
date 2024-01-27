@@ -234,3 +234,39 @@ Zo ziet mijn css er uit voor mijn wave:
 Ik heb de website live weten te kunnen zetten op Vercel. Hierbij de link: https://i-love-web-app-one.vercel.app/
 
 # Testen
+
+## Lighthouse test
+
+**Performance**
+Ik heb een performance test uitgevoerd op mijn webpagina. De score viel erg tegen:
+
+<img width="738" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/eb038011-497e-4e3b-8f05-02a7ea7b0300">
+
+Het grootste probleem was de Largest Contentful Paint element. Dit komt omdat mijn plaatje die ik uit Hygraph ophaal best groot is.
+
+<img width="671" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/a6386094-15f6-4156-8aae-9bec81d3ca84">
+
+Voor de rest heb ik javascript in mijn code staan dat nog niet gebruikt wordt. Ik probeerde view transitions toe te passen maar dat is helaas nog niet gelukt.
+
+
+**Accesibility**
+Ook heb ik een accessibility test uitgevoerd op mijn website. Hier kwam een goede score uit!
+
+<img width="527" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/3fd4c65f-4f19-4f63-84a1-bf9abf0d79be">
+
+Ik heb als opmerking dat ik geen title heb toegevoegd aan mijn website. Dit is nu wel het geval.
+
+<img width="764" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/8c940490-5433-49cd-8910-8db03dfdf3b2">
+
+
+## Browser test
+
+Ik heb op verschillende browsers mijn website getest.
+
+Chrome:
+
+<img width="1189" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/abfa21f0-a829-4882-9b36-a0e52253127b">
+
+Safari:
+
+
