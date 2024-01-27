@@ -296,8 +296,7 @@ Als je de Chrome browser opent op je telefoon dan ziet het er wel netjes uit:
 
 ## Colour contrast analyser
 
-Ik heb ook gekeken naar mijn kleuren contrast en dat zag er prima uit op 1 gedeelte na. Namelijk het versterkt contrast met normale tekst:
+Ik heb ook gekeken naar mijn kleuren contrast en dat zag er prima uit op 1 gedeelte na. Namelijk het versterkt contrast met normale tekst. Verder heb ik een contrastverhouding gekregen van 6,2:1. Ik heb de kleuren voor nu gelaten omdat ik het er zo goed en duidelijk genoeg uit zie vinden.
 
 <img width="473" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/4148eb36-4b17-4959-b8a8-2078f0d91ba0">
 
-Verder heb ik een contrastverhouding gekregen van 6,2:1 wat niet verkeerd is!
