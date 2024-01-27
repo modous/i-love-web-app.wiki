@@ -300,3 +300,11 @@ Ik heb ook gekeken naar mijn kleuren contrast en dat zag er prima uit op 1 gedee
 
 <img width="473" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/4148eb36-4b17-4959-b8a8-2078f0d91ba0">
 
+
+## Html validator
+
+Ik heb hem door de html validator laten lopen maar krijg veel errors waar ik niks aan heb. Zoals je ziet zijn er veel errors over het niet goed sluiten van tags terwijl die wel goed gesloten zijn:
+
+<img width="1017" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/148605c5-7ea0-47f0-95fe-4b9e53b8a977">
+
+
