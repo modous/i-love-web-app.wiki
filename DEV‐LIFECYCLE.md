@@ -214,4 +214,6 @@ Zo ziet mijn css er uit voor mijn wave:
 
 # Integreren
 
+Ik heb de website live weten te kunnen zetten op Vercel. Hierbij de link: https://i-love-web-app-one.vercel.app/
+
 # Testen
