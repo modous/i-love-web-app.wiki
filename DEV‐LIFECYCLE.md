@@ -61,6 +61,23 @@ Hierbij mijn desktop schets in figma:
 Dit gebeurt er wanneer je op een blog klikt: 
 <img width="823" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/4223e852-2e2d-4298-b22f-d6ade0c4cb9d">
 
+
+## Nieuwe Figma schetsen
+
+Ik was met mijn idee om content te hiden in een div naar Joost gegaan. Die vertelde me dat het vrij moeilijk was om mijn probleem met css op te lossen. Hij gaf toen aan dat ik beter gewoon een readmore kon maken waarna ik naar een nieuwe pagina ga. Om dit te kunnen realiseren ben ik opnieuw begonnen met schetsen. Voor mij werkt schetsen maken in Figma veel beter dan op papier. Ik heb dan een veel duidelijkere beeld van wat ik wil ga maken.
+
+Ik heb gekozen voor een 3 column layout bij een groot scherm: 
+<img width="845" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/6be852ee-216f-4aa5-91e3-d177914f2fb2">
+
+
+Voor een tablet scherm heb ik gekozen voor een 2 column layout:
+
+<img width="364" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/c0bee84b-4baf-4b61-bd9d-7b9b8e3ceffc">
+
+En voor een telefoon scherm een 1 column layout:
+
+<img width="204" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/1b1219fb-e791-42ac-8757-a80a965d7762">
+
 # Bouwen
 
 Dit is hoe mijn code structuur er uit ziet:
