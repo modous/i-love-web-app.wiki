@@ -294,3 +294,10 @@ Als je de Chrome browser opent op je telefoon dan ziet het er wel netjes uit:
 <img width="243" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/11baea68-935b-441f-8f9b-293cc8f98657">
 
 
+## Colour contrast analyser
+
+Ik heb ook gekeken naar mijn kleuren contrast en dat zag er prima uit op 1 gedeelte na. Namelijk het versterkt contrast met normale tekst:
+
+<img width="473" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/4148eb36-4b17-4959-b8a8-2078f0d91ba0">
+
+Verder heb ik een contrastverhouding gekregen van 6,2:1 wat niet verkeerd is!
