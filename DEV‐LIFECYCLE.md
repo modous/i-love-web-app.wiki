@@ -282,7 +282,7 @@ In safari blijkt dat de golvende animaties in de header niet helemaal lekker lop
 
 **Samsung internet browser(phone):**
 
-Ik krijg een zwarte background in plaats van wit en zijn de kleuren allemaal ook wat donkerder op de samsung internet browser: 
+Ik heb voor de Samsung internet browser getest op dark mode. Zoals je ziet is de achtergrond zwart wat de website gelijk een stuk lelijker maakt. Wel is alles wel nog te lezen alleen zijn de contrasten wat donkerder: 
 
 <img width="245" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/db37374a-5192-4ac8-9200-ec9bf00d5d2f">
 
