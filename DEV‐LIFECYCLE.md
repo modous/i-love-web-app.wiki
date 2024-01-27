@@ -48,6 +48,9 @@ Ook heb ik een desktop schets gemaakt. Voor de desktop schets moet ik ervoor zor
 
 <img width="488" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/6eb34331-e9dd-401d-83d3-3e76bcdb19a4">
 
+Ik heb in figma de schets gemaakt van hoe het er uit moet komen te zien. Wanneer je op read more klikt wordt je gelinkt naar een nieuwe pagina met alleen de content van die bepaalde blog: 
+<img width="868" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/818685db-162c-4a99-9f17-c95652ed10ee">
+
 
 ## Figma schets:
 Hierbij mijn mobile schets in figma:
