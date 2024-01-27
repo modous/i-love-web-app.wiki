@@ -233,6 +233,9 @@ Zo ziet mijn css er uit voor mijn wave:
 
 Ik heb de website live weten te kunnen zetten op Vercel. Hierbij de link: https://i-love-web-app-one.vercel.app/
 
+<img width="1027" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/40b62319-ead9-49d9-b35c-c6cc50e8140c">
+
+
 # Testen
 
 ## Lighthouse test
