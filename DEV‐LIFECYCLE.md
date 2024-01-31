@@ -231,6 +231,44 @@ Zo ziet mijn css er uit voor mijn wave:
 	}
 ```
 
+Ik gebruik in plaats van een slug een id om een nieuwe url te bieden voor mijn "read more" pagina. Zo ziet mijn nieuwe map structuur eruit: 
+
+<img width="164" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/42cdb0a7-a758-4dfc-aab7-181d92d8642a">
+
+Ik moest hiervoor weer mijn Hygraph key en url importeren en de gql:
+
+<img width="522" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/4a2067fc-39be-49e7-93b5-711d2a88610b">
+
+Ook heb ik een nieuwe query gemaakt in Hygraph waar ik de id meegeef en ik een where aan toevoeg zodat hij specifiek 1 id meegeeft voor mijn url.
+
+Voor de Read morge page heb ik een header component geimporteerd en heb ik weer een for each query gemaakt om te zorgen dat de data geladen wordt. De data dat ik namelijk terug krijg zit in een array. Wat ik ook mogelijk heb kunnen doen is: data.blogs[0].title (voorbeeld) 
+omdat er maar 1 specifieke data geladen wordt in de array kan je het ook op deze manier dus doen. Ik zelf heb er echter voor gekozen om het in een for each te doen: 
+
+```html
+<body>
+	<Header />
+
+	<main>
+		{#if data.blogs}
+			{#each data.blogs as { notes, title, date, image } (title)}
+				<section class="blog">
+					<h2>{title}</h2>
+					<date>{date}</date>
+					<div class="imageNotes">
+						<img src={image.url} alt="event plaatje" loading="lazy" />
+						<div>
+							<h2 class="notesHeader">-Notes-</h2>
+							<p class="notes">{@html notes.text}</p>
+						</div>
+					</div>
+				</section>
+			{/each}
+		{:else}
+			<p>Post not found.</p>
+		{/if}
+	</main>
+</body>
+```
 
 # Integreren
 
