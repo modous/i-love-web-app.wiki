@@ -317,4 +317,11 @@ Ook heb ik een pagespeed insight test gedaan waar ik op bijna alle vlakken een g
 
 <img width="1295" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/03f85287-59bc-4d68-9154-e17b428e8e46">
 
+## Tab Test
+
+Ik Heb een tab test gedaan en gekeken of je door de website kan tabben en dit ging vrij goed. Het enige probleem wat ik zag is dat de outlining soms over de plaatje erboven heen gaat waardoor het een beetje lelijk is maar verder is het goed navolgbaar.
+
+<img width="332" alt="image" src="https://github.com/modous/i-love-web-app/assets/34092733/9a4297bf-5281-417f-8050-28b3d0994750">
+
+
 
